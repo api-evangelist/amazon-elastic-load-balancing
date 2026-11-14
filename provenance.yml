@@ -44,6 +44,15 @@ artifacts:
   capabilities/amazon-elastic-load-balancing-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  changelog/amazon-elastic-load-balancing-changelog.yml:
+    method: searched
+    evidence: declared in the artifact
+  cli/amazon-elastic-load-balancing-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-elastic-load-balancing-listeners-api.opencollection.json:
     method: derived
     evidence: openapi/amazon-elastic-load-balancing-listeners-api
@@ -80,6 +89,27 @@ artifacts:
   collections/amazon-elastic-load-balancing.postman_collection.json:
     method: derived
     evidence: openapi/amazon-elastic-load-balancing
+  compliance/amazon-elastic-load-balancing-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-elastic-load-balancing-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-elastic-load-balancing-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-elastic-load-balancing-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-elastic-load-balancing-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-elastic-load-balancing-error-codes.yml:
+    method: searched
+    evidence: declared in the artifact
+  errors/amazon-elastic-load-balancing-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-elastic-load-balancing-action-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -134,6 +164,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-elastic-load-balancing-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -146,7 +179,31 @@ artifacts:
   json-schema/amazon-elastic-load-balancing-action-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-add-listener-certificates-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-add-listener-certificates-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-add-tags-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-add-tags-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-add-trust-store-revocations-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-add-trust-store-revocations-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-elastic-load-balancing-create-listener-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-create-load-balancer-policy-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-create-load-balancer-policy-output-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-elastic-load-balancing-create-load-balancer-response-schema.json:
@@ -158,7 +215,31 @@ artifacts:
   json-schema/amazon-elastic-load-balancing-create-target-group-response-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-create-trust-store-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-create-trust-store-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-delete-load-balancer-policy-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-describe-capacity-reservation-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-describe-listener-certificates-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-describe-listener-certificates-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-elastic-load-balancing-describe-listeners-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-describe-load-balancer-policies-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-describe-load-balancer-policies-output-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-elastic-load-balancing-describe-load-balancers-response-schema.json:
@@ -167,10 +248,31 @@ artifacts:
   json-schema/amazon-elastic-load-balancing-describe-rules-response-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-describe-sslpolicies-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-describe-tags-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-describe-tags-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-elastic-load-balancing-describe-target-groups-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-elastic-load-balancing-describe-target-health-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-describe-trust-store-revocations-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-describe-trust-store-revocations-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-describe-trust-stores-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-describe-trust-stores-output-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-elastic-load-balancing-listener-schema.json:
@@ -179,10 +281,49 @@ artifacts:
   json-schema/amazon-elastic-load-balancing-load-balancer-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-modify-capacity-reservation-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-modify-trust-store-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-modify-trust-store-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-remove-listener-certificates-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-remove-listener-certificates-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-remove-tags-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-remove-tags-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-remove-trust-store-revocations-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-remove-trust-store-revocations-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-elastic-load-balancing-rule-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-elastic-load-balancing-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-set-ip-address-type-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-set-load-balancer-policies-for-backend-server-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-set-security-groups-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elastic-load-balancing-set-subnets-input-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-elastic-load-balancing-tag-schema.json:
@@ -242,7 +383,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -311,19 +452,33 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-elastic-load-balancing-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-elastic-load-balancing-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-elastic-load-balancing-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-elastic-load-balancing-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-elastic-load-balancing-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-elastic-load-balancing-listener-certificate-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-elastic-load-balancing-listeners-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/amazon-elastic-load-balancing-load-balancer-policy-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-elastic-load-balancing-load-balancers-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-elastic-load-balancing-operations-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -337,14 +492,20 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-elastic-load-balancing-targets-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-elastic-load-balancing-trust-store-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-elastic-load-balancing-trust-store-revocation-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-elastic-load-balancing-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-elastic-load-balancing-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-elastic-load-balancing-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -355,6 +516,9 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   rules/amazon-elastic-load-balancing-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-elastic-load-balancing-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-elastic-load-balancing-spectral-rules.yml:
@@ -372,9 +536,32 @@ artifacts:
   sla/amazon-elastic-load-balancing-sla.yml:
     method: generated
     evidence: declared in the artifact
+  smithy/elastic-load-balancing-2012-06-01.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/elastic-load-balancing/service/2012-06-01/elastic-load-balancing-2012-06-01.json
+      (sha256 7ffc80b858fa, fetched 2026-11-11T21:09:26+00:00)
   smithy/elastic-load-balancing-v2-2015-12-01.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/elastic-load-balancing-v2/service/2015-12-01/elastic-load-balancing-v2-2015-12-01.json
+      (sha256 b8e2667dc021, fetched 2026-11-11T21:09:25+00:00)
+  terms/amazon-elastic-load-balancing-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-elastic-load-balancing-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-elastic-load-balancing-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-elastic-load-balancing-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-elastic-load-balancing-repost-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-elastic-load-balancing-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-elastic-load-balancing-well-known.yml:
     method: unknown
     evidence: no authorship recorded

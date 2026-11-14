@@ -1,7 +1,8 @@
 name: Amazon Elastic Load Balancing
-description: Amazon Elastic Load Balancing automatically distributes incoming application traffic across
-  multiple targets, such as Amazon EC2 instances, containers, IP addresses, and Lambda functions, ensuring
-  high availability and fault tolerance for your applications.
+
+description: Amazon Elastic Load Balancing automatically distributes incoming application traffic across multiple targets, such as Amazon EC2
+  instances, containers, IP addresses, and Lambda functions, ensuring high availability and fault tolerance for your applications.
+
 deliveryModel:
   model: saas
   open_source: false
@@ -14,6 +15,7 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 accessModel:
   pricing: freemium
   onboarding: self-serve
@@ -29,13 +31,18 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
+
 url: https://aws.amazon.com/elasticloadbalancing/
+
 created: '2024-01-15'
+
 modified: '2026-09-16'
+
 specificationVersion: '0.23'
+
 tags:
 - Amazon Web Services
 - High Availability
@@ -49,210 +56,58 @@ tags_raw:
 - Load Balancing
 - Networking
 - Scalability
-apis:
-- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-listeners-api
-  name: Amazon Elastic Load Balancing Listeners API
-  description: Operations for creating and managing listeners
-  humanURL: https://aws.amazon.com/elasticloadbalancing/
-  baseURL: https://elasticloadbalancing.amazonaws.com
-  tags:
-  - Listeners
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elastic-load-balancing-listeners-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/
-  - type: APIReference
-    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/APIReference/
-  - type: GettingStarted
-    url: https://aws.amazon.com/elasticloadbalancing/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/elasticloadbalancing/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/elasticloadbalancing/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-action-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-create-listener-response-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-create-load-balancer-response-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-elastic-load-balancing-context.jsonld
-- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-load-balancers-api
-  name: Amazon Elastic Load Balancing Load Balancers API
-  description: Operations for creating and managing load balancers
-  humanURL: https://aws.amazon.com/elasticloadbalancing/
-  baseURL: https://elasticloadbalancing.amazonaws.com
-  tags:
-  - Load Balancer
-  tags_raw:
-  - Load Balancers
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elastic-load-balancing-load-balancers-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/
-  - type: APIReference
-    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/APIReference/
-  - type: GettingStarted
-    url: https://aws.amazon.com/elasticloadbalancing/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/elasticloadbalancing/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/elasticloadbalancing/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-action-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-create-listener-response-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-create-load-balancer-response-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-elastic-load-balancing-context.jsonld
-- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-rules-api
-  name: Amazon Elastic Load Balancing Rules API
-  description: Operations for creating and managing listener rules
-  humanURL: https://aws.amazon.com/elasticloadbalancing/
-  baseURL: https://elasticloadbalancing.amazonaws.com
-  tags:
-  - Rules
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elastic-load-balancing-rules-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/
-  - type: APIReference
-    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/APIReference/
-  - type: GettingStarted
-    url: https://aws.amazon.com/elasticloadbalancing/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/elasticloadbalancing/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/elasticloadbalancing/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-action-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-create-listener-response-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-create-load-balancer-response-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-elastic-load-balancing-context.jsonld
-- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-target-groups-api
-  name: Amazon Elastic Load Balancing Target Groups API
-  description: Operations for creating and managing target groups
-  humanURL: https://aws.amazon.com/elasticloadbalancing/
-  baseURL: https://elasticloadbalancing.amazonaws.com
-  tags:
-  - Target Groups
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elastic-load-balancing-target-groups-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/
-  - type: APIReference
-    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/APIReference/
-  - type: GettingStarted
-    url: https://aws.amazon.com/elasticloadbalancing/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/elasticloadbalancing/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/elasticloadbalancing/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-action-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-create-listener-response-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-create-load-balancer-response-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-elastic-load-balancing-context.jsonld
-- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-targets-api
-  name: Amazon Elastic Load Balancing Targets API
-  description: Operations for registering and deregistering targets
-  humanURL: https://aws.amazon.com/elasticloadbalancing/
-  baseURL: https://elasticloadbalancing.amazonaws.com
-  tags:
-  - Targets
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elastic-load-balancing-targets-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/
-  - type: APIReference
-    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/APIReference/
-  - type: GettingStarted
-    url: https://aws.amazon.com/elasticloadbalancing/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/elasticloadbalancing/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/elasticloadbalancing/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-action-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-create-listener-response-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-load-balancing-create-load-balancer-response-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-elastic-load-balancing-context.jsonld
-- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-listener-certificate-api
-  name: Amazon Elastic Load Balancing Elastic Load Balancing Listener Certificate API
-  description: >-
-    The Elastic Load Balancing Listener Certificate API from Amazon Elastic Load Balancing — 3 operation(s)
-    for elastic load balancing listener certificate.
-  humanURL: https://aws.amazon.com/elasticloadbalancing/
-  baseURL: https://elasticloadbalancing.amazonaws.com
-  tags:
-  - Elastic Load Balancing Listener Certificate
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elastic-load-balancing-listener-certificate-api-openapi.yml
-- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-operations-api
-  name: Amazon Elastic Load Balancing Elastic Load Balancing Operations API
-  description: >-
-    The Elastic Load Balancing Operations API from Amazon Elastic Load Balancing — 21 operation(s) for
-    elastic load balancing operations.
-  humanURL: https://aws.amazon.com/elasticloadbalancing/
-  baseURL: https://elasticloadbalancing.amazonaws.com
-  tags:
-  - Elastic Load Balancing Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elastic-load-balancing-operations-api-openapi.yml
-- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-tag-api
-  name: Amazon Elastic Load Balancing Elastic Load Balancing Tag API
-  description: >-
-    The Elastic Load Balancing Tag API from Amazon Elastic Load Balancing — 3 operation(s) for elastic
-    load balancing tag.
-  humanURL: https://aws.amazon.com/elasticloadbalancing/
-  baseURL: https://elasticloadbalancing.amazonaws.com
-  tags:
-  - Elastic Load Balancing Tag
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elastic-load-balancing-tag-api-openapi.yml
-- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-trust-store-api
-  name: Amazon Elastic Load Balancing Elastic Load Balancing Trust Store API
-  description: >-
-    The Elastic Load Balancing Trust Store API from Amazon Elastic Load Balancing — 4 operation(s) for
-    elastic load balancing trust store.
-  humanURL: https://aws.amazon.com/elasticloadbalancing/
-  baseURL: https://elasticloadbalancing.amazonaws.com
-  tags:
-  - Elastic Load Balancing Trust Store
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elastic-load-balancing-trust-store-api-openapi.yml
-- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-trust-store-revocation-api
-  name: Amazon Elastic Load Balancing Elastic Load Balancing Trust Store Revocation API
-  description: >-
-    The Elastic Load Balancing Trust Store Revocation API from Amazon Elastic Load Balancing — 3 operation(s)
-    for elastic load balancing trust store revocation.
-  humanURL: https://aws.amazon.com/elasticloadbalancing/
-  baseURL: https://elasticloadbalancing.amazonaws.com
-  tags:
-  - Elastic Load Balancing Trust Store Revocation
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elastic-load-balancing-trust-store-revocation-api-openapi.yml
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+
 common:
+- type: Spectral
+  url: rules/amazon-elastic-load-balancing-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-elastic-load-balancing-rules.yml
+- type: Spectral
+  url: rules/amazon-elastic-load-balancing-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-elastic-load-balancing-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-elastic-load-balancing-data-model.yml
+- type: CLI
+  url: cli/amazon-elastic-load-balancing-cli.yml
+- type: ChangeLog
+  url: changelog/amazon-elastic-load-balancing-changelog.yml
+- type: Idempotency
+  url: conventions/amazon-elastic-load-balancing-conventions.yml
+- type: Conventions
+  url: conventions/amazon-elastic-load-balancing-conventions.yml
+- type: Lifecycle
+  url: lifecycle/amazon-elastic-load-balancing-lifecycle.yml
+- type: ErrorCatalog
+  url: errors/amazon-elastic-load-balancing-error-codes.yml
+- type: ErrorCatalog
+  url: errors/amazon-elastic-load-balancing-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-elastic-load-balancing-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-elastic-load-balancing-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-elastic-load-balancing-security.txt
+- type: SecurityTxt
+  url: well-known/amazon-elastic-load-balancing-repost-security.txt
+- type: WellKnown
+  url: well-known/amazon-elastic-load-balancing-well-known.yml
+- type: Hosts
+  url: hosts/amazon-elastic-load-balancing-hosts.yml
+- type: Vendors
+  url: vendors/amazon-elastic-load-balancing-vendors.yml
+- type: SDKs
+  url: packages/amazon-elastic-load-balancing-packages.yml
+- type: Packages
+  url: packages/amazon-elastic-load-balancing-packages.yml
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://developer.amazon.com/frustration-free-setup
 - type: RateLimits
   url: rate-limits/amazon-elastic-load-balancing-rate-limits.yml
 - type: FinOps
@@ -389,6 +244,287 @@ common:
     description: Protect applications from web exploits and bots
 - type: Integrations
   url: https://aws.amazon.com/marketplace
+- type: UsageTerms
+  url: terms/amazon-elastic-load-balancing-terms-of-service.yml
+- type: Attestations
+  url: compliance/amazon-elastic-load-balancing-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-elastic-load-balancing-eligibility.yml
+
+apis:
+- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-listeners-api
+  name: Amazon Elastic Load Balancing Listeners API
+  description: Operations for creating and managing listeners
+  humanURL: https://aws.amazon.com/elasticloadbalancing/
+  baseURL: https://elasticloadbalancing.amazonaws.com
+  tags:
+  - Listeners
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elastic-load-balancing-listeners-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/
+  - type: APIReference
+    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/APIReference/
+  - type: GettingStarted
+    url: https://aws.amazon.com/elasticloadbalancing/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/elasticloadbalancing/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/elasticloadbalancing/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-action-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-create-listener-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-create-load-balancer-response-schema.json
+  - type: JSONLD
+    url: json-ld/amazon-elastic-load-balancing-context.jsonld
+- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-load-balancers-api
+  name: Amazon Elastic Load Balancing Load Balancers API
+  description: Operations for creating and managing load balancers
+  humanURL: https://aws.amazon.com/elasticloadbalancing/
+  baseURL: https://elasticloadbalancing.amazonaws.com
+  tags:
+  - Load Balancer
+  tags_raw:
+  - Load Balancers
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elastic-load-balancing-load-balancers-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/
+  - type: APIReference
+    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/APIReference/
+  - type: GettingStarted
+    url: https://aws.amazon.com/elasticloadbalancing/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/elasticloadbalancing/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/elasticloadbalancing/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-create-listener-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-create-load-balancer-response-schema.json
+  - type: JSONLD
+    url: json-ld/amazon-elastic-load-balancing-context.jsonld
+- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-rules-api
+  name: Amazon Elastic Load Balancing Rules API
+  description: Operations for creating and managing listener rules
+  humanURL: https://aws.amazon.com/elasticloadbalancing/
+  baseURL: https://elasticloadbalancing.amazonaws.com
+  tags:
+  - Rules
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elastic-load-balancing-rules-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/
+  - type: APIReference
+    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/APIReference/
+  - type: GettingStarted
+    url: https://aws.amazon.com/elasticloadbalancing/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/elasticloadbalancing/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/elasticloadbalancing/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-action-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-create-listener-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-create-load-balancer-response-schema.json
+  - type: JSONLD
+    url: json-ld/amazon-elastic-load-balancing-context.jsonld
+- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-target-groups-api
+  name: Amazon Elastic Load Balancing Target Groups API
+  description: Operations for creating and managing target groups
+  humanURL: https://aws.amazon.com/elasticloadbalancing/
+  baseURL: https://elasticloadbalancing.amazonaws.com
+  tags:
+  - Target Groups
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elastic-load-balancing-target-groups-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/
+  - type: APIReference
+    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/APIReference/
+  - type: GettingStarted
+    url: https://aws.amazon.com/elasticloadbalancing/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/elasticloadbalancing/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/elasticloadbalancing/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-create-listener-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-create-load-balancer-response-schema.json
+  - type: JSONLD
+    url: json-ld/amazon-elastic-load-balancing-context.jsonld
+- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-targets-api
+  name: Amazon Elastic Load Balancing Targets API
+  description: Operations for registering and deregistering targets
+  humanURL: https://aws.amazon.com/elasticloadbalancing/
+  baseURL: https://elasticloadbalancing.amazonaws.com
+  tags:
+  - Targets
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elastic-load-balancing-targets-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/
+  - type: APIReference
+    url: https://docs.aws.amazon.com/elasticloadbalancing/latest/APIReference/
+  - type: GettingStarted
+    url: https://aws.amazon.com/elasticloadbalancing/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/elasticloadbalancing/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/elasticloadbalancing/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-create-listener-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-create-load-balancer-response-schema.json
+  - type: JSONLD
+    url: json-ld/amazon-elastic-load-balancing-context.jsonld
+- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-listener-certificate-api
+  name: Amazon Elastic Load Balancing Elastic Load Balancing Listener Certificate API
+  description: The Elastic Load Balancing Listener Certificate API from Amazon Elastic Load Balancing — 3 operation(s) for elastic load balancing
+    listener certificate.
+  humanURL: https://aws.amazon.com/elasticloadbalancing/
+  baseURL: https://elasticloadbalancing.amazonaws.com
+  tags:
+  - Elastic Load Balancing Listener Certificate
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elastic-load-balancing-listener-certificate-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-remove-listener-certificates-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-add-listener-certificates-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-describe-listener-certificates-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-describe-listener-certificates-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-add-listener-certificates-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-remove-listener-certificates-output-schema.json
+- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-operations-api
+  name: Amazon Elastic Load Balancing Elastic Load Balancing Operations API
+  description: The Elastic Load Balancing Operations API from Amazon Elastic Load Balancing — 21 operation(s) for elastic load balancing operations.
+  humanURL: https://aws.amazon.com/elasticloadbalancing/
+  baseURL: https://elasticloadbalancing.amazonaws.com
+  tags:
+  - Elastic Load Balancing Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elastic-load-balancing-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-set-subnets-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-set-ip-address-type-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-set-security-groups-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-describe-sslpolicies-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-describe-capacity-reservation-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-modify-capacity-reservation-output-schema.json
+- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-tag-api
+  name: Amazon Elastic Load Balancing Elastic Load Balancing Tag API
+  description: The Elastic Load Balancing Tag API from Amazon Elastic Load Balancing — 3 operation(s) for elastic load balancing tag.
+  humanURL: https://aws.amazon.com/elasticloadbalancing/
+  baseURL: https://elasticloadbalancing.amazonaws.com
+  tags:
+  - Elastic Load Balancing Tag
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elastic-load-balancing-tag-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-remove-tags-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-add-tags-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-describe-tags-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-describe-tags-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-add-tags-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-remove-tags-output-schema.json
+- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-trust-store-api
+  name: Amazon Elastic Load Balancing Elastic Load Balancing Trust Store API
+  description: The Elastic Load Balancing Trust Store API from Amazon Elastic Load Balancing — 4 operation(s) for elastic load balancing trust
+    store.
+  humanURL: https://aws.amazon.com/elasticloadbalancing/
+  baseURL: https://elasticloadbalancing.amazonaws.com
+  tags:
+  - Elastic Load Balancing Trust Store
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elastic-load-balancing-trust-store-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-create-trust-store-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-modify-trust-store-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-describe-trust-stores-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-describe-trust-stores-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-modify-trust-store-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-create-trust-store-output-schema.json
+- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-trust-store-revocation-api
+  name: Amazon Elastic Load Balancing Elastic Load Balancing Trust Store Revocation API
+  description: The Elastic Load Balancing Trust Store Revocation API from Amazon Elastic Load Balancing — 3 operation(s) for elastic load balancing
+    trust store revocation.
+  humanURL: https://aws.amazon.com/elasticloadbalancing/
+  baseURL: https://elasticloadbalancing.amazonaws.com
+  tags:
+  - Elastic Load Balancing Trust Store Revocation
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elastic-load-balancing-trust-store-revocation-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-describe-trust-store-revocations-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-describe-trust-store-revocations-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-remove-trust-store-revocations-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-add-trust-store-revocations-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-add-trust-store-revocations-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-remove-trust-store-revocations-output-schema.json
+- aid: amazon-elastic-load-balancing:amazon-elastic-load-balancing-load-balancer-policy-api
+  name: Amazon Elastic Load Balancing Elastic Load Balancing Load Balancer Policy API
+  description: The Elastic Load Balancing Load Balancer Policy API from Amazon Elastic Load Balancing — 4 operation(s) for elastic load balancing
+    load balancer policy.
+  humanURL: https://aws.amazon.com/elasticloadbalancing/
+  baseURL: https://elasticloadbalancing.amazonaws.com
+  tags:
+  - Elastic Load Balancing Load Balancer Policy
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elastic-load-balancing-load-balancer-policy-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-create-load-balancer-policy-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-set-load-balancer-policies-for-backend-server-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-delete-load-balancer-policy-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-describe-load-balancer-policies-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-describe-load-balancer-policies-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elastic-load-balancing-create-load-balancer-policy-output-schema.json
+
 integrations:
 - name: Sign in
 - name: Agent Mode
@@ -399,8 +535,12 @@ integrations:
 - name: Become a Channel Partner
 - name: Sell in AWS Marketplace
 - name: Manage Your Account
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 6
+  pass: local-v6

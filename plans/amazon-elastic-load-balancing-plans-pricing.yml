@@ -2,6 +2,7 @@
 generated: '2026-09-20'
 method: searched
 source: https://aws.amazon.com/elasticloadbalancing/pricing/
+name: Amazon Elastic Load Balancing API Plans
 sources:
 - https://aws.amazon.com/elasticloadbalancing/pricing/
 provenance:
@@ -95,7 +96,7 @@ rate_limit_statements:
 - 600 new connections/flows per second.
 - 60,000 active connections/flows (sampled per minute).
 x-canonical:
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - hybrid
